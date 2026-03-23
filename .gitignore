@@ -1,0 +1,23 @@
+/.gradle/
+/.idea/
+
+# Android/Gradle build outputs
+**/build/
+captures/
+
+# Local machine config
+local.properties
+
+# VS Code
+.vscode/
+
+# Python virtual environment and tooling artifacts
+.venv/
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Pulled/debug data files
+*.db
